@@ -8,12 +8,16 @@ Cleo enters the master content and delivers to development team (Nath) who revie
 
 **Step 2 - Run Validation Macro to Ensure a "clean" .xslx file**
 Nath runs an Excel validation macro to ensure the file is clean (i.e. it will result in valid intermediate .csv and .json files when processed ins Step 3):
+
 -only allowable values for minAge, maxAge are whole numbers (no decimals) between 0 and 150
+
 -only allowable values for gender are "f", "m", "all"
+
 -no illegal characters "," "<" ">" in remaining fields
+
 etc.
 
-Step 3 - Save as .csv and run csvjson tool 
+**Step 3 - Save as .csv and run csvjson tool **
 topics.csv and tests.csv are generated using Save As
 topics.json and tests.json are generated using csvjson tool
 https://www.npmjs.com/package/csvjson
@@ -24,9 +28,13 @@ NOTE:  we may decide to drop this step if we decide Firebase is not needed
 
 **Step 5 - JavaScript functions insert HTML tages to create htmltopics.json and htmltests.json**
 The JavaScript functions are implemented either as Firebase REST functions (if step 4 exists) or as utility functions in the CanBeWell app.
+
 -first line of each topic/test text (provider, patient) is bolded as a title "<b>firstline</b>" tags
+
 -first line after a blank line of each topic/text text (provider, patient) is also bolded as a title
+
 -[display:link] tags are transformed into <a> tags
+
 -[embed: link] tags are transformed into <img>  tags
 
 **Step 6 - CanBeWell app displays appropriate text from htmltopics.json and htmltests.json in response to user interaction**
