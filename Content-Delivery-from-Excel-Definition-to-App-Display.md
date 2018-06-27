@@ -17,7 +17,7 @@ Nath runs an Excel validation macro to ensure the file is clean (i.e. it will re
 
 etc.
 
-**Step 3 - Save as .csv and run csvjson tool **
+**Step 3 - Save as .csv and run csvjson tool**
 topics.csv and tests.csv are generated using Save As
 topics.json and tests.json are generated using csvjson tool
 https://www.npmjs.com/package/csvjson
