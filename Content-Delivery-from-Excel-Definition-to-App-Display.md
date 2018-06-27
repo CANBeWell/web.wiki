@@ -1,0 +1,31 @@
+Here are the steps involved in the process of transforming the content defined in the Topics and Tests.xlsx file into a htmlTopics.json and htmlTests.json file that drives the content displayed in the CanBeWell app.The official versions of these files are stored on Google Drive in folder Cleo's Content Master Files.  Comments-Topics and Tests.docx is also stored there. It lists any potential or known problems with the .xslx file.
+https://drive.google.com/drive/u/1/folders/1LIsTj8L2F9uVbIIySDUbWf3bAxNucP6K
+A number of intermediate files are also created:  topics.csv, tests.csv, topics.json, tests.json. 
+
+**Step 1 - Edit and Review Topics and Tests.xlsx**
+Cleo enters the master content and delivers to development team (Nath) who reviews and sanity checks the file.  Small corrections may be performed by Nath.  Any corrections or problems and potential problems that cannot be fixed by minor corrections are documented in the Comments-Topics and Tests.docx file.
+
+**Step 2 - Run Validation Macro to Ensure a "clean" .xslx file**
+Nath runs an Excel validation macro to ensure the file is clean (i.e. it will result in valid intermediate .csv and .json files when processed ins Step 3):
+-only allowable values for minAge, maxAge are whole numbers (no decimals) between 0 and 150
+-only allowable values for gender are "f", "m", "all"
+-no illegal characters "," "<" ">" in remaining fields
+etc.
+
+Step 3 - Save as .csv and run csvjson tool 
+topics.csv and tests.csv are generated using Save As
+topics.json and tests.json are generated using csvjson tool
+https://www.npmjs.com/package/csvjson
+
+**Step 4 - Load topics.json and tests.json into Firebase database**
+The existing content in firebase database should be overwritten (not appended).
+NOTE:  we may decide to drop this step if we decide Firebase is not needed
+
+**Step 5 - JavaScript functions insert HTML tages to create htmltopics.json and htmltests.json**
+The JavaScript functions are implemented either as Firebase REST functions (if step 4 exists) or as utility functions in the CanBeWell app.
+-first line of each topic/test text (provider, patient) is bolded as a title <b> tags
+-first line after a blank line of each topic/text text (provider, patient) is bolded as a title
+-[[display:link]] tags are transformed into <a> href="link" display </a> tags
+-[[embed: link]] tags are transformed into <img src="link"> tags
+
+**Step 6 - CanBeWell app displays appropriate text from htmltopics.json and htmltests.json in response to user interaction**
