@@ -1,5 +1,6 @@
 Here are the steps involved in the process of transforming the content defined in the Topics and Tests.xlsx file into a htmlTopics.json and htmlTests.json file that drives the content displayed in the CanBeWell app.The official versions of these files are stored on Google Drive in folder Cleo's Content Master Files.  Comments-Topics and Tests.docx is also stored there. It lists any potential or known problems with the .xslx file.
 https://drive.google.com/drive/u/1/folders/1LIsTj8L2F9uVbIIySDUbWf3bAxNucP6K
+
 A number of intermediate files are also created:  topics.csv, tests.csv, topics.json, tests.json. 
 
 **Step 1 - Edit and Review Topics and Tests.xlsx**
@@ -23,9 +24,9 @@ NOTE:  we may decide to drop this step if we decide Firebase is not needed
 
 **Step 5 - JavaScript functions insert HTML tages to create htmltopics.json and htmltests.json**
 The JavaScript functions are implemented either as Firebase REST functions (if step 4 exists) or as utility functions in the CanBeWell app.
--first line of each topic/test text (provider, patient) is bolded as a title <b> tags
--first line after a blank line of each topic/text text (provider, patient) is bolded as a title
--[[display:link]] tags are transformed into <a> href="link" display </a> tags
--[[embed: link]] tags are transformed into <img src="link"> tags
+-first line of each topic/test text (provider, patient) is bolded as a title "<b>firstline</b>" tags
+-first line after a blank line of each topic/text text (provider, patient) is also bolded as a title
+-[display:link] tags are transformed into <a> tags
+-[embed: link] tags are transformed into <img>  tags
 
 **Step 6 - CanBeWell app displays appropriate text from htmltopics.json and htmltests.json in response to user interaction**
