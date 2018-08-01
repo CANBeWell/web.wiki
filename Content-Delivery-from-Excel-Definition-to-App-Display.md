@@ -5,7 +5,7 @@ A number of intermediate files are also created:  topics.csv, tests.csv, topics.
 
 **Step 1 - Edit and Review Topics and Tests.xlsx**
 
-Cleo enters the master content and delivers to development team (Nath) who reviews and sanity checks the file.  Small corrections may be performed by Nath.  Any corrections or problems and potential problems that cannot be fixed by minor corrections are documented in the Comments-Topics and Tests.docx file.
+Cleo enters the master content and delivers to development team (Arupjyoti Nath) who reviews and sanity checks the file.  Small corrections may be performed by Nath.  Any corrections or problems and potential problems that cannot be fixed by minor corrections are documented in the Comments-Topics and Tests.docx file.
 
 **Step 2 - Run Validation Macro to Ensure a "clean" .xslx file**
 
@@ -21,9 +21,8 @@ etc.
 
 **Step 3 - Save as .csv and run csvjson tool**
 
-topics.csv and tests.csv are generated using Save As
-topics.json and tests.json are generated using csvjson tool
-https://www.npmjs.com/package/csvjson
+topics.csv and tests.csv are generated using Save As CSV-UTF (Commar delimited) option from Microsoft excel sheet 
+topics.json and tests.json are generated using online csvjson tool https://www.csvjson.com/csv2json. After generating the json file, it is being validated using the online tool https://www.csvjson.com/json_beautifier. 
 
 **Step 4 - Load topics.json and tests.json into Firebase database**
 
