@@ -15,3 +15,4 @@ Few rules for the editing of the excel sheet are as follows:
 3.	For any kinds of link in any of the field in the excel sheet, the link should be inside a double square bracket [[]] and indicated in red font colour. The highlighted word of the link should be mentioned first and followed by a semicolon and then the main link. For an example, if we want to insert a link with the word “more info”, it will be like [[more info; http://www.osteoporosis.ca/osteoporosis-and-you/nutrition/]]. 
 4.	The minimum age value is 18 for this app and age below 18 is not allowed to include.
 5.	The maximum age value is 150 and age above 150 is not allowed to enter. 
+
