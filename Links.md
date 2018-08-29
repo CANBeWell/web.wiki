@@ -5,7 +5,7 @@ an semi colon separating the name of the link and the URL (;),
 follow by the url
 end with an pair of square brackets (]]),
 Ex: 
-[[Visit Google; https://www.google.ca/]]
+[[Visit Google;https://www.google.ca/]]
 
 ## Link to an Image:
 begins and ends with an pair of square brackets ([[]]),
@@ -13,7 +13,7 @@ between the brackets there's the words "image",
 an semi colon (;),
 follow by the "images/name of the file.png" (Ex: images/size of drink.png) *this is an segment of an URL
 Ex: 
-[[image; size of drink.jpg]]
+[[image;size of drink.jpg]]
 
 ## Link to an topic:
 begins with an pair of square brackets ([[),
