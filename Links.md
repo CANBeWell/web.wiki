@@ -5,7 +5,7 @@ an semi colon separating the name of the link and the URL (;),
 follow by the url
 end with an pair of square brackets (]]),
 Ex: 
-/[/[Visit Google;https://www.google.ca//]/]
+[[Visit Google;https://www.google.ca/]]
 
 ## Link to an Image:
 begins and ends with an pair of square brackets ([[]]),
