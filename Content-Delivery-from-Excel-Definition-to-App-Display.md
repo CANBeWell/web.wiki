@@ -21,7 +21,7 @@ etc.
 
 **Step 3 - Save as .csv and run csvjson tool**
 
-topics.csv and tests.csv are generated using Save As CSV-UTF (Commar delimited) option from Microsoft excel sheet 
+topics.csv and tests.csv are generated in a two step process.  First, Save As .csv from Excel, which unfortunately saves it in ANSI encoding, but the csvjson tool requires UTF-8.  So open in Notepad or Notepad++ and Save as UTF-8. 
 topics.json and tests.json are generated using online csvjson tool https://www.csvjson.com/csv2json. After generating the json file, it is being validated using the online tool https://www.csvjson.com/json_beautifier. 
 
 **Step 4 - Load topics.json and tests.json into Firebase database**
