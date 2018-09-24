@@ -2,7 +2,7 @@ Welcome to the CANBeWell web wiki!
 
 The application can be accessed here: http://quickforms2.eecs.uottawa.ca/canbewell
 
-Follow these instructions if you want to install it on the home screen of your mobile phone: http://quickforms.eecs.uottawa.ca/canbewell/How to have Canbewell on your home screen.pdf
+Follow these instructions if you want to install it on the home screen of your mobile phone: http://quickforms.eecs.uottawa.ca/canbewell/CANBeWellHomeScreen.pdf
 
 
 This repository is for managing the development of the web app for CANBeWell (source code, issue management, project planning).
